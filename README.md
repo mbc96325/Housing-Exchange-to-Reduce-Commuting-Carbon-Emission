@@ -1,3 +1,14 @@
 # Housing-Exchange-to-Reduce-Commuting-Carbon-Emission
 
-OD matrix data is too large to upload. It is available upon reasonable requests
+## Installation:
+**python version == 3.8**
+
+```
+pip install -r requirements.txt
+```
+## unzip data
+```
+python code/__uncompress_data.py
+```
+## run model
+Run from A01 ~ A10 to replicate the model results and generate figrues.
