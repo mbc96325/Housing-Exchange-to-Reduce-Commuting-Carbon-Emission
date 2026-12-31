@@ -332,8 +332,8 @@ def generate_edges_for_all(config, city_folder, model_res_name, all_data, skip_e
     para = pd.read_csv(f'regression_res/dcm_mode_choice_{model_res_name}.csv', index_col=0)
     B_TIME = para.loc[f'B_TIME']['Value']
     B_COST = para.loc[f'B_COST']['Value']
-    std_B_TIME = abs(para.loc[f'B_COST']['Std err'])
-    std_B_COST = abs(para.loc[f'B_TIME']['Std err'])
+    std_B_TIME = abs(para.loc['B_TIME']['Std err'])
+    std_B_COST = abs(para.loc['B_COST']['Std err'])
     ## approximate vot mean and std
     N = 10000
     np.random.seed(100)
